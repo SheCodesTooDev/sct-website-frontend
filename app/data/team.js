@@ -20,7 +20,7 @@ import Ayalaheb from "../assets/sct/ayalaheb.png";
 export const team = [
   {
     id: 1,
-    name: "Raghad Al-Abboodi",
+    name: "Raghad Atkinson",
     position: "Founder and Executive Director",
     image: Raghad,
   },
